@@ -141,8 +141,7 @@ print('All updated to epoch', epoch)
 ### Full deploy + test cycle
 
 ```bash
-# 1. Push code
-git push
+# 1. Land the GitHub PR via /submit with merge authorization. Verify the merge on origin/main.
 
 # 2. Deploy Lambda (executor + event-router + dispatcher)
 cogent update lambda

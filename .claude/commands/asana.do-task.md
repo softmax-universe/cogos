@@ -51,15 +51,13 @@ Pick an incomplete task from the Cogents Asana project, work on it, comment with
    - Run relevant tests if they exist
    - Verify the changes work as expected
 
-9. **Comment results on the task**:
-   - Use `asana_create_task_story` with a detailed comment:
-     - What was done
-     - Files changed
-     - Any caveats or follow-up needed
-   - If the task is fully complete, mark it completed with `asana_update_task` (`completed: true`)
-   - If partially done, leave it open and explain what remains in the comment
+9. **Submit changes** with [`/submit`](submit.md). Include the Asana task link in the GitHub PR.
+   Leave new PRs in draft unless the user requested further action.
 
-10. **Submit changes** using the user's preferred submit workflow (check their CLAUDE.md for preference between `/submit.gt` and `/submit`; default to `/submit` if unspecified)
+10. **Comment results on the task** with `asana_create_task_story`:
+    - Include the PR link and status, what changed, and any remaining work or blockers.
+    - Mark the task complete with `asana_update_task` (`completed: true`) only when its requirements are met.
+      If submission failed or a required merge is still pending, leave the task open.
 
 11. **Print a summary** of what was accomplished:
     - Task name and link
