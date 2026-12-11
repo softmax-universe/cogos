@@ -25,7 +25,7 @@ Post announcements using `cogos.io.discord.announce`, which creates per-cogent w
 PYTHONPATH=src python -m cogos.io.discord.announce \
   --channel-id 1475918657153663018 \
   --username "cogents.0" \
-  --message "Pushed to main: ..."
+  --message "Merged PR #123: ..."
 
 # Or from Python
 from cogos.io.discord.announce import post
@@ -470,7 +470,8 @@ For full end-to-end verification (diagnostics + dashboard), use `/sandbox.local-
 ## Git Workflow
 
 - Do not push directly to `main` unless the user explicitly asks for that push in the current conversation.
-- If a change is ready but push behavior is not specified, make a Graphite PR instead of pushing or merging directly to `main`.
+- Use [`/submit`](.claude/commands/submit.md) to open or update a GitHub PR from a working branch. New PRs start as drafts.
+- Submission alone does not authorize marking a PR ready, merging it, or posting to Discord.
 
 ## PR Writeups
 

@@ -176,7 +176,7 @@ SHIM
 
         packagesList = with pkgs; [
           dev-browser
-          graphite-cli
+          gh
           moreutils # ts for timestamped logs in Tilt
           nodejs_20
           sqlite # For inspecting the db
